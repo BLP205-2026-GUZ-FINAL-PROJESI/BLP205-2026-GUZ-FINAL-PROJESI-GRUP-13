@@ -1,6 +1,10 @@
+// Modul 2: Yigin (Stack) ve Kuyruk (Queue)
+// Sorumlu: Muhammed Furkan Genckurt
+
 #include <iostream>
 #include <string>
 #include "modul2.h"
+#include "ortak.h"
 using namespace std;
 
 // Yigin dugumu: bir islem kaydi ve altindaki dugum
@@ -25,7 +29,7 @@ void stackPeek() {
         cout << "Yigin bos." << endl;
         return;
     }
-    cout << "En ustteki islem: " << yiginTepe->aciklama << endl;
+    cout << "Son islem: " << yiginTepe->aciklama << endl;
 }
 
 // En ustteki islemi yigindan cikarir ve bellekten siler
@@ -35,7 +39,7 @@ void stackPop() {
         return;
     }
     Islem* silinecek = yiginTepe;
-    cout << "Cikarildi: " << silinecek->aciklama << endl;
+    cout << "Gecmisten cikarildi: " << silinecek->aciklama << endl;
     yiginTepe = yiginTepe->alt;
     delete silinecek;
 }
@@ -87,17 +91,24 @@ void queueEnqueue(string ogrenciNo, string adSoyad, string kitap) {
         kuyrukSon->sonraki = yeni;
     }
     kuyrukSon = yeni;
+
+    // Islem gecmisine kaydedilir
+    stackPush("Siraya eklendi: " + adSoyad + " - " + kitap);
 }
 
-// Siradaki ilk ogrenciye hizmet verir ve siradan cikarir
+// Siradaki ilk ogrenciye kitabi verir ve onu siradan cikarir
 void queueDequeue() {
     if (kuyrukBas == NULL) {
         cout << "Sira bos, bekleyen ogrenci yok." << endl;
         return;
     }
     Ogrenci* silinecek = kuyrukBas;
-    cout << "Hizmet verildi: " << silinecek->adSoyad
+    cout << "Kitap verildi: " << silinecek->adSoyad
          << " (" << silinecek->ogrenciNo << ") - " << silinecek->kitap << endl;
+
+    // Islem gecmisine kaydedilir
+    stackPush("Kitap verildi: " + silinecek->adSoyad + " - " + silinecek->kitap);
+
     kuyrukBas = kuyrukBas->sonraki;
     if (kuyrukBas == NULL) {
         kuyrukSon = NULL;
@@ -130,3 +141,64 @@ void queueTemizle() {
     }
     kuyrukSon = NULL;
 }
+
+// Program acilisinda test icin ornek ogrenciler ekler
+void ornekOgrencileriYukle() {
+    queueEnqueue("2025001", "Ali Yilmaz", "Simyaci");
+    queueEnqueue("2025002", "Ayse Kaya", "Suc ve Ceza");
+    queueEnqueue("2025003", "Mehmet Demir", "Kurk Mantolu Madonna");
+}
+
+// Modul 2 alt menusu
+void modul2Menu() {
+    int secim;
+    string ogrenciNo, adSoyad, kitap;
+
+    do {
+        cout << endl << "--- MODUL 2: YIGIN (STACK) VE KUYRUK (QUEUE) ---" << endl;
+        cout << "1. Odunc sirasina ogrenci ekle (Enqueue)" << endl;
+        cout << "2. Siradaki ogrenciye kitap ver (Dequeue)" << endl;
+        cout << "3. Bekleme sirasini listele (FIFO)" << endl;
+        cout << "4. Islem gecmisini listele (LIFO)" << endl;
+        cout << "5. Son islemi goster (Peek)" << endl;
+        cout << "6. Son islemi gecmisten cikar (Pop)" << endl;
+        cout << "0. Ana menuye don" << endl;
+        cout << "Seciminiz: ";
+        secim = sayiOku();
+
+        switch (secim) {
+            case 1:
+                cout << "Ogrenci no: ";
+                ogrenciNo = metinOku();
+                cout << "Ad soyad: ";
+                adSoyad = metinOku();
+                cout << "Istenen kitap: ";
+                kitap = metinOku();
+                queueEnqueue(ogrenciNo, adSoyad, kitap);
+                cout << adSoyad << " siraya eklendi." << endl;
+                break;
+            case 2:
+                queueDequeue();
+                break;
+            case 3:
+                cout << "Bekleme sirasi (ilk gelen en basta):" << endl;
+                queueListele();
+                break;
+            case 4:
+                cout << "Islem gecmisi (en son yapilan en ustte):" << endl;
+                stackListele();
+                break;
+            case 5:
+                stackPeek();
+                break;
+            case 6:
+                stackPop();
+                break;
+            case 0:
+                break;
+            default:
+                cout << "Gecersiz secim, 0 ile 6 arasinda bir sayi girin." << endl;
+        }
+    } while (secim != 0);
+}
+
