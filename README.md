@@ -40,8 +40,10 @@ Eklenecek.
 
 ## Testler
 
-Eklenecek.
+Yapılan testler ve sonuçları: [TEST_SENARYOLARI.md](TEST_SENARYOLARI.md)
 
 ## Bilinen Sınırlılıklar
 
-Eklenecek.
+- Modül 1, 3 ve 4 henüz eklenmedi, ana menüde bu seçenekler "henuz eklenmedi" mesajı veriyor.
+- Öğrenci numarasında sadece boş olup olmadığı kontrol ediliyor, harf girilirse de kabul ediliyor.
+- Programa Türkçe karakterle yazılan bilgiler bazı bilgisayarların konsolunda bozuk görünebilir.
