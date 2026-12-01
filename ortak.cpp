@@ -14,10 +14,20 @@ int sayiOku() {
     return sayi;
 }
 
+// Girilen metnin bos olup olmadigini kontrol eder (sadece bosluk da bos sayilir)
+bool bosMu(string metin) {
+    for (unsigned int i = 0; i < metin.length(); i++) {
+        if (metin[i] != ' ') {
+            return false;
+        }
+    }
+    return true;
+}
+
 string metinOku() {
     string metin;
     getline(cin, metin);
-    while (metin == "") {
+    while (bosMu(metin)) {
         cout << "Bos birakilamaz, tekrar girin: ";
         getline(cin, metin);
     }
