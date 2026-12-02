@@ -10,7 +10,7 @@ BLP 205 Veri Yapıları dersi final projesi. Kitap kataloğu, duyurular, ödün�
 |---|---|---|
 | 1 | Çift yönlü bağlı liste (kitaplar), dairesel bağlı liste (duyurular), dosya işlemleri | - |
 | 2 | Stack (işlem geçmişi), Queue (ödünç bekleme sırası) | Muhammed Furkan Gençkurt |
-| 3 | Bubble Sort, Insertion Sort, Quick Sort, Binary Search | - |
+| 3 | Bubble Sort, Insertion Sort, Quick Sort, Binary Search | Bora Sözen |
 | 4 | Komşuluk matrisi ile graf, BFS, DFS, Dijkstra | - |
 
 Görev dağılımı: [GOREV_DAGILIMI.md](GOREV_DAGILIMI.md)
