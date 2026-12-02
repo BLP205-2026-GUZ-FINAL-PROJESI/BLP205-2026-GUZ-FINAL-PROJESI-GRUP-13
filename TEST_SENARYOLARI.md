@@ -29,7 +29,7 @@ Testler 1 ve 2 Aralık'ta Dev-C++ ile yapıldı.
 |---|---|---|---|---|
 | 17 | Bubble Sort ve Insertion Sort | Modül 3'te `1` | Kitaplar sayfa sayısına göre sıralanır, sayaçlar gösterilir (Bubble: 15 karşılaştırma, 11 takas; Insertion: 13 karşılaştırma, 11 kaydırma) | Geçti |
 | 18 | Quick Sort | Modül 3'te `2` | Kitaplar ID'ye göre sıralanır (9 karşılaştırma, 3 takas) | Geçti |
-| 19 | Binary Search, bulunan ID | `102` | "102 numarali kitap 3 adimda bulundu" | Geçti |
+| 19 | Binary Search, bulunan ID | `104` | "104 numarali kitap 3 adimda bulundu" | Geçti |
 | 20 | Binary Search, bulunamayan ID | `110` | "110 numarali kitap bulunamadi (3 adim)" | Geçti |
 | 21 | Ana menüye dönüş | Modül 3'te `0` | Ana menü tekrar açılır | Geçti |
 
