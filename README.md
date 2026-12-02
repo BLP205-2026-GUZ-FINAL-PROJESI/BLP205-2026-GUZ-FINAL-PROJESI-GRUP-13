@@ -18,7 +18,7 @@ Görev dağılımı: [GOREV_DAGILIMI.md](GOREV_DAGILIMI.md)
 ## Derleme ve Çalıştırma
 
 ```
-g++ -std=c++11 main.cpp ortak.cpp modul2.cpp -o kutuphane
+g++ -std=c++11 main.cpp ortak.cpp modul2.cpp modul3.cpp -o kutuphane
 ./kutuphane
 ```
 
@@ -44,6 +44,7 @@ Yapılan testler ve sonuçları: [TEST_SENARYOLARI.md](TEST_SENARYOLARI.md)
 
 ## Bilinen Sınırlılıklar
 
-- Modül 1, 3 ve 4 henüz eklenmedi, ana menüde bu seçenekler "henuz eklenmedi" mesajı veriyor.
+- Modül 1 ve 4 henüz eklenmedi, ana menüde bu seçenekler "henuz eklenmedi" mesajı veriyor.
+- Modül 1 olmadığı için Modül 3, kitap listesi olarak 6 kitaplık örnek bir bağlı liste kullanıyor.
 - Öğrenci numarasında sadece boş olup olmadığı kontrol ediliyor, harf girilirse de kabul ediliyor.
 - Programa Türkçe karakterle yazılan bilgiler bazı bilgisayarların konsolunda bozuk görünebilir.

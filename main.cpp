@@ -1,12 +1,14 @@
 #include <iostream>
 #include "ortak.h"
 #include "modul2.h"
+#include "modul3.h"
 using namespace std;
 
 int main() {
     int secim;
 
     ornekOgrencileriYukle();
+    ornekKitapListesiOlustur();
     cout << "Ornek veriler yuklendi." << endl;
 
     do {
@@ -27,7 +29,7 @@ int main() {
                 modul2Menu();
                 break;
             case 3:
-                cout << "Modul 3 henuz eklenmedi." << endl;
+                modul3Menu();
                 break;
             case 4:
                 cout << "Modul 4 henuz eklenmedi." << endl;
@@ -43,5 +45,6 @@ int main() {
     // new ile olusturulan tum dugumler silinir
     stackTemizle();
     queueTemizle();
+    modul3Temizle();
     return 0;
 }
