@@ -6,7 +6,7 @@ Proje: Kampüs Kütüphanesi ve Öğrenci Hizmetleri Otomasyonu (BLP 205 Veri Ya
 |---|---|---|---|---|---|---|
 | Modül 1: Bağlı listeler ve dosya işlemleri | - | - | - | `modul1.h`, `modul1.cpp` | - | - |
 | Modül 2: Stack ve Queue | Muhammed Furkan Gençkurt | 202507012084 | mFurkanGenckurt | `modul2.h`, `modul2.cpp`: `stackPush`, `stackPop`, `stackPeek`, `stackListele`, `stackTemizle`, `queueEnqueue`, `queueDequeue`, `queueListele`, `queueTemizle`, `ornekOgrencileriYukle`, `modul2Menu` | Boş yığın ve boş kuyruk, LIFO ve FIFO sırası, hatalı menü girişi, çıkışta bellek temizliği | `ortak.h` ve `ortak.cpp` (Kitap yapısı, `sayiOku`, `metinOku`), ana menü (`main.cpp`), README, test senaryoları, ekran görüntüleri |
-| Modül 3: Sıralama ve arama | - | - | - | `modul3.h`, `modul3.cpp` | - | - |
+| Modül 3: Sıralama ve arama | Bora Sözen | 202507012075 | Lungopls | `modul3.h`, `modul3.cpp`: `listedenDiziyeAktar`, `bubbleSortSayfa`, `insertionSortSayfa`, `quickSortID`, `binarySearchID`, `diziyiYazdir`, `modul3Menu`, `modul3Temizle` | Sıralama sonuçları ve sayaçlar, Binary Search ile bulunan ve bulunamayan ID | Örnek kitap listesi |
 | Modül 4: Graf ve kampüs rotası | - | - | - | `modul4.h`, `modul4.cpp` | - | - |
 
 Grup üyeleri: Eren Norçin, Doğukan Yıldırım, Bora Sözen, Muhammed Furkan Gençkurt. Boş satırları modülü alan arkadaşlar dolduracak.
