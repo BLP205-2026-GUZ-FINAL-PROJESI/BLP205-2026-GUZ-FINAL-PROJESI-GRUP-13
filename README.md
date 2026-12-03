@@ -36,7 +36,26 @@ Diğer modüller eklendikçe dosyaları bu komuta eklenecek.
 
 ## Örnek Kullanım
 
-Eklenecek.
+Program açılınca örnek veriler yüklenir ve ana menü gelir. Bir modül seçilir, işlem bitince 0 ile ana menüye dönülür.
+
+**Ana menü**
+
+![Ana menü](ekran_goruntuleri/01_ana_menu.png)
+
+**Modül 2: Stack ve Queue**
+
+![Modül 2 menüsü](ekran_goruntuleri/02_modul2_menu.png)
+![Ödünç sırası](ekran_goruntuleri/03_modul2_sira.png)
+![İşlem geçmişi](ekran_goruntuleri/04_modul2_islem_gecmisi.png)
+![Ana menüye dönüş](ekran_goruntuleri/05_modul2_ana_menuye_donus.png)
+
+**Modül 3: Sıralama ve Arama**
+
+![Modül 3 menüsü](ekran_goruntuleri/06_modul3_menu.png)
+![Bubble Sort ve Insertion Sort](ekran_goruntuleri/07_modul3_bubble_insertion.png)
+![Quick Sort](ekran_goruntuleri/08_modul3_quick_sort.png)
+![Binary Search, bulunan ID](ekran_goruntuleri/09_modul3_arama_bulundu.png)
+![Binary Search, bulunamayan ID](ekran_goruntuleri/10_modul3_arama_bulunamadi.png)
 
 ## Testler
 
