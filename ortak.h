@@ -19,4 +19,10 @@ int sayiOku();
 // Kullanicidan bosluk iceren bir satir okur, bos giriste tekrar sorar
 std::string metinOku();
 
+// Ad soyad gibi rakam icermemesi gereken bir metin okur
+std::string isimOku();
+
+// Ogrenci numarasi gibi sadece rakamdan olusan bir metin okur
+std::string numaraOku();
+
 #endif

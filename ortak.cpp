@@ -33,3 +33,41 @@ string metinOku() {
     }
     return metin;
 }
+
+// Metinde rakam olup olmadigini kontrol eder
+bool rakamVarMi(string metin) {
+    for (unsigned int i = 0; i < metin.length(); i++) {
+        if (metin[i] >= '0' && metin[i] <= '9') {
+            return true;
+        }
+    }
+    return false;
+}
+
+// Metnin sadece rakamlardan olusup olusmadigini kontrol eder
+bool sadeceRakamMi(string metin) {
+    for (unsigned int i = 0; i < metin.length(); i++) {
+        if (metin[i] < '0' || metin[i] > '9') {
+            return false;
+        }
+    }
+    return true;
+}
+
+string isimOku() {
+    string isim = metinOku();
+    while (rakamVarMi(isim)) {
+        cout << "Rakam iceremez, tekrar girin: ";
+        isim = metinOku();
+    }
+    return isim;
+}
+
+string numaraOku() {
+    string numara = metinOku();
+    while (!sadeceRakamMi(numara)) {
+        cout << "Sadece rakam girin: ";
+        numara = metinOku();
+    }
+    return numara;
+}

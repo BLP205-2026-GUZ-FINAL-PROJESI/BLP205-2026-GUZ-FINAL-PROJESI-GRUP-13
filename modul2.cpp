@@ -169,9 +169,9 @@ void modul2Menu() {
         switch (secim) {
             case 1:
                 cout << "Ogrenci no: ";
-                ogrenciNo = metinOku();
+                ogrenciNo = numaraOku();
                 cout << "Ad soyad: ";
-                adSoyad = metinOku();
+                adSoyad = isimOku();
                 cout << "Istenen kitap: ";
                 kitap = metinOku();
                 queueEnqueue(ogrenciNo, adSoyad, kitap);
